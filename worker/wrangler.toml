@@ -1,0 +1,11 @@
+name = "nocturnal-vital-pulse"
+main = "pulse-worker.js"
+compatibility_date = "2025-01-01"
+
+# 1. Run: npx wrangler kv namespace create VITAL_KV
+# 2. Replace the id below with the generated KV namespace ID
+# 3. Run: npx wrangler secret put BEAT_TOKEN
+# 4. Run: npx wrangler deploy
+[[kv_namespaces]]
+binding = "VITAL_KV"
+id = "00343847c4594b91a2903b7701b4cd6c"

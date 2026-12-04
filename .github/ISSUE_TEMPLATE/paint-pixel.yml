@@ -1,0 +1,30 @@
+name: "■ Paint on the 16x10 Shared Canvas"
+description: "Paint up to 3 pixels on the monochrome + moonlight silver-blue canvas on this profile README."
+title: "pixel: "
+labels: ["pixel"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pick up to 3 coordinates from **`A0`** to **`P9`** (`A`–`P` columns, `0`–`9` rows) and choose a palette tone.
+        GitHub Actions will paint your pixel(s), update the timelapse GIF, and close this issue automatically.
+  - type: input
+    id: coordinates
+    attributes:
+      label: Coordinate(s)
+      description: "Up to 3 coordinates separated by commas or spaces (e.g. H4 or A0, B0, C0)."
+      placeholder: "H4"
+    validations:
+      required: true
+  - type: dropdown
+    id: color
+    attributes:
+      label: Color
+      options:
+        - moonlight
+        - ink
+        - silver
+        - erase
+      default: 0
+    validations:
+      required: true

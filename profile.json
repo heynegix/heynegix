@@ -1,0 +1,51 @@
+{
+  "github_username": "heynegix",
+  "display_name": "Negix",
+  "handle_label": "@heynegix",
+  "tagline": "We are developing local AI software that can be used without a GPU.",
+  "meta_line": "15 2011/05 · Student",
+  "timezone_offset_hours": 9,
+  "timezone_label": "JST",
+  "x_handle": "heynegix",
+  "pulse_worker_url": "https://nocturnal-vital-pulse.negix.workers.dev",
+  "secret_message": [
+    "Shh. You actually executed a PNG image with Python.",
+    "Most visitors never look past the pixels.",
+    "Edit secret_message in profile.json to hide your own note here."
+  ],
+  "works": [
+    {
+      "name": "Koeiro",
+      "summary_line1": "local AI VoiceChanger",
+      "summary_line2": "Everyone wants to have their ideal voice, right?",
+      "tech": ["Python"],
+      "repo_url": "https://github.com/heynegix/koeiro",
+      "demo_url": ""
+    },
+    {
+      "name": "A.U.R.I.S",
+      "summary_line1": "Adaptive Unified Reality Intelligence System",
+      "summary_line2": "A.U.R.I.S is my partner.",
+      "tech": ["Rust", "Python"],
+      "repo_url": "https://github.com/heynegix/A.U.R.I.S",
+      "demo_url": ""
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "role": "scripting · ml",
+      "symbol_id": "python"
+    },
+    {
+      "name": "Java",
+      "role": "backend · jvm",
+      "symbol_id": "java"
+    },
+    {
+      "name": "Rust",
+      "role": "systems · cli",
+      "symbol_id": "rust"
+    }
+  ]
+}

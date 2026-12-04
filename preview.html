@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Negix — GitHub Profile README Preview</title>
+  <style>
+    :root {
+      --canvas: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8d96a0;
+      --link: #4493f8;
+      --code-bg: rgba(110, 118, 129, 0.4);
+      --border: #30363d;
+      --bar-bg: rgba(22, 27, 34, 0.9);
+    }
+    html[data-theme="light"] {
+      --canvas: #ffffff;
+      --fg: #1f2328;
+      --muted: #656d76;
+      --link: #0969da;
+      --code-bg: rgba(175, 184, 193, 0.2);
+      --border: #d0d7de;
+      --bar-bg: rgba(246, 248, 250, 0.92);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--canvas);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    .theme-btn {
+      position: fixed;
+      top: 14px;
+      right: 16px;
+      z-index: 20;
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bar-bg);
+      color: var(--fg);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .markdown-body {
+      max-width: 896px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    p { margin: 0 0 16px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      padding: 0.2em 0.4em;
+      font-size: 85%;
+      background: var(--code-bg);
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace;
+    }
+    sub { font-size: 75%; color: var(--muted); vertical-align: baseline; }
+    summary { cursor: pointer; color: var(--muted); list-style-position: inside; }
+    img { max-width: 100%; height: auto; display: inline-block; }
+    .full { width: 100%; display: block; }
+    .portrait { width: 220px; height: 220px; }
+    .work-title { width: 440px; max-width: 100%; }
+    .work-item { margin: 18px 0 26px; }
+    .spacer { height: 18px; }
+  </style>
+</head>
+<body>
+  <button id="toggleBtn" class="theme-btn" type="button">Theme: Dark</button>
+  <article class="markdown-body">
+    <p><img class="portrait" data-swap="assets/portrait-{mode}.png" src="assets/portrait-dark.png" alt="Portrait" /></p>
+    <p><img class="full" data-swap="assets/hero-title-{mode}.svg" src="assets/hero-title-dark.svg" alt="Negix" /></p>
+    <p>We are developing local AI software that can be used without a GPU.</p>
+    <p><code>@heynegix</code> · 15 2011/05 · Student</p>
+    <p><sub>Psst: the portrait above is also a runnable Python program.</sub><br><sub><code>curl -sLo p.png https://raw.githubusercontent.com/heynegix/heynegix/main/assets/portrait-dark.png &amp;&amp; python3 p.png</code></sub></p>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/pulse-{mode}.svg" src="assets/type/pulse-dark.svg" alt="Vital Signs" /></p>
+    <p><img class="full" data-swap="assets/pulse-{mode}.svg" src="assets/pulse-dark.svg" alt="Vital EKG" /></p>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/work-{mode}.svg" src="assets/type/work-dark.svg" alt="Selected Work" /></p>
+    <p class="work-item"><a href="https://github.com/heynegix/koeiro"><img class="work-title" data-swap="assets/type/work-1-{mode}.svg" src="assets/type/work-1-dark.svg" alt="Koeiro" /></a><br>local AI VoiceChanger<br>Everyone wants to have their ideal voice, right?<br><sub>Python · <a href="https://github.com/heynegix/koeiro">Repository</a></sub></p><p class="work-item"><a href="https://github.com/heynegix/A.U.R.I.S"><img class="work-title" data-swap="assets/type/work-2-{mode}.svg" src="assets/type/work-2-dark.svg" alt="A.U.R.I.S" /></a><br>Adaptive Unified Reality Intelligence System<br>A.U.R.I.S is my partner.<br><sub>Rust · Python · <a href="https://github.com/heynegix/A.U.R.I.S">Repository</a></sub></p>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/stack-{mode}.svg" src="assets/type/stack-dark.svg" alt="Stack" /></p>
+    <p><img class="full" data-swap="assets/stack-{mode}.svg" src="assets/stack-dark.svg" alt="Stack Orrery" /></p>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/activity-{mode}.svg" src="assets/type/activity-dark.svg" alt="Activity" /></p>
+    <p><img class="full" data-swap="assets/activity-{mode}.svg" src="assets/activity-dark.svg" alt="Activity Telemetry" /></p>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/canvas-{mode}.svg" src="assets/type/canvas-dark.svg" alt="Shared Canvas" /></p>
+    <p><img class="full" data-swap="assets/canvas-{mode}.svg" src="assets/canvas-dark.svg" alt="16x10 Shared Canvas" /></p>
+    <p>
+      Paint:
+      <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-pixel.yml&labels=pixel&color=ink&title=pixel%3A+">■ Ink</a> ·
+      <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-pixel.yml&labels=pixel&color=silver&title=pixel%3A+">■ Silver</a> ·
+      <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-pixel.yml&labels=pixel&color=moonlight&title=pixel%3A+">✦ Moonlight</a> ·
+      <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-pixel.yml&labels=pixel&color=erase&title=pixel%3A+">□ Erase</a> ·
+      <sub>4 strokes</sub>
+    </p>
+    <details>
+      <summary><sub>Watch canvas timelapse</sub></summary>
+      <p><img src="assets/canvas-timelapse.gif" width="320" alt="Canvas timelapse" /></p>
+    </details>
+    <div class="spacer"></div>
+    <p><img class="full" data-swap="assets/type/find-me-{mode}.svg" src="assets/type/find-me-dark.svg" alt="Find Me" /></p>
+    <p>
+      <a href="https://x.com/heynegix"><img width="48" data-swap="assets/x-{mode}.svg" src="assets/x-dark.svg" alt="X" /></a>
+      <br><a href="https://x.com/heynegix">@heynegix</a>
+    </p>
+    <div class="spacer"></div>
+    <p>
+      <img width="32" data-swap="assets/moon-{mode}.svg" src="assets/moon-dark.svg" alt="Moon Phase" />
+      <br><sub>Waning Crescent · 24% illuminated · 2026-12-04 UTC</sub><br>
+      <sub>Shh... quietly crafted for dark and light modes.</sub>
+    </p>
+  </article>
+  <script>
+    const btn = document.getElementById("toggleBtn");
+    const root = document.documentElement;
+    function applyTheme(mode) {
+      root.setAttribute("data-theme", mode);
+      document.querySelectorAll("img[data-swap]").forEach((img) => {
+        img.src = img.getAttribute("data-swap").replace("{mode}", mode);
+      });
+      btn.textContent = mode === "dark" ? "Theme: Dark" : "Theme: Light";
+    }
+    const q = new URLSearchParams(window.location.search).get("theme");
+    if (q === "light" || q === "dark") applyTheme(q);
+    btn.addEventListener("click", () => {
+      applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+  </script>
+</body>
+</html>
