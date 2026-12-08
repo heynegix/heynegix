@@ -135,10 +135,10 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/moon-dark.svg">
-<img src="assets/moon-light.svg" width="32" alt="Waning Crescent">
+<img src="assets/moon-light.svg" width="32" alt="New Moon">
 </picture>
 <br>
-<sub><!--moon-phase-->Waning Crescent · 7% illuminated · 2026-12-06 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->New Moon · 2% illuminated · 2026-12-08 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
