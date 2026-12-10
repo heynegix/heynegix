@@ -138,7 +138,7 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <img src="assets/moon-light.svg" width="32" alt="New Moon">
 </picture>
 <br>
-<sub><!--moon-phase-->New Moon · 0% illuminated · 2026-12-09 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->New Moon · 1% illuminated · 2026-12-10 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
