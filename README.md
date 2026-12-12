@@ -138,7 +138,7 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <img src="assets/moon-light.svg" width="32" alt="Waxing Crescent">
 </picture>
 <br>
-<sub><!--moon-phase-->Waxing Crescent · 4% illuminated · 2026-12-11 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->Waxing Crescent · 9% illuminated · 2026-12-12 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
