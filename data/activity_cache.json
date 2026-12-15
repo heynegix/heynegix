@@ -1,8 +1,8 @@
 {
   "source": "github_live",
-  "updated_at": "2026-12-14T05:37:40Z",
+  "updated_at": "2026-12-15T11:57:59Z",
   "timezone_label": "JST",
-  "total_commits_90d": 51,
+  "total_commits_90d": 39,
   "public_repos": 5,
   "nocturnal_pct": 61,
   "peak_hour": 23,
@@ -85,8 +85,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
   ]
