@@ -135,10 +135,10 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/moon-dark.svg">
-<img src="assets/moon-light.svg" width="32" alt="First Quarter">
+<img src="assets/moon-light.svg" width="32" alt="Waxing Gibbous">
 </picture>
 <br>
-<sub><!--moon-phase-->First Quarter · 60% illuminated · 2026-12-17 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->Waxing Gibbous · 71% illuminated · 2026-12-18 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
