@@ -14,7 +14,7 @@
 We are developing local AI software that can be used without a GPU.
 </p>
 <p>
-<code>@heynegix</code> ·Student
+<code>@heynegix</code> · Student
 </p>
 <p>
 <sub>Psst: the portrait above is also a runnable Python program.</sub><br>
