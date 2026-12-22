@@ -14,7 +14,7 @@
 We are developing local AI software that can be used without a GPU.
 </p>
 <p>
-<code>@heynegix</code> · Student
+<code>@heynegix</code> · 15 2011/05 · Student
 </p>
 <p>
 <sub>Psst: the portrait above is also a runnable Python program.</sub><br>
@@ -135,10 +135,10 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/moon-dark.svg">
-<img src="assets/moon-light.svg" width="32" alt="Waxing Gibbous">
+<img src="assets/moon-light.svg" width="32" alt="Full Moon">
 </picture>
 <br>
-<sub><!--moon-phase-->Waxing Gibbous · 94% illuminated · 2026-12-21 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->Full Moon · 98% illuminated · 2026-12-22 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
