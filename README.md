@@ -138,7 +138,7 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <img src="assets/moon-light.svg" width="32" alt="Waning Gibbous">
 </picture>
 <br>
-<sub><!--moon-phase-->Waning Gibbous · 86% illuminated · 2026-12-27 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->Waning Gibbous · 76% illuminated · 2026-12-29 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
