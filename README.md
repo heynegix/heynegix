@@ -138,7 +138,7 @@ Paint: <a href="https://github.com/heynegix/heynegix/issues/new?template=paint-p
 <img src="assets/moon-light.svg" width="32" alt="Last Quarter">
 </picture>
 <br>
-<sub><!--moon-phase-->Last Quarter · 68% illuminated · 2026-12-29 UTC<!--/moon-phase--></sub><br>
+<sub><!--moon-phase-->Last Quarter · 56% illuminated · 2026-12-30 UTC<!--/moon-phase--></sub><br>
 <sub>Shh... quietly crafted for dark and light modes.</sub>
 </p>
 
